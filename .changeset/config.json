@@ -1,0 +1,25 @@
+{
+  "$schema": "https://unpkg.com/@changesets/config@3.1.2/schema.json",
+  "changelog": [
+    "@changesets/changelog-github",
+    { "repo": "TanStack/ai", "disableThanks": true }
+  ],
+  "commit": false,
+  "access": "public",
+  "baseBranch": "main",
+  "updateInternalDependencies": "patch",
+  "fixed": [],
+  "linked": [],
+  "ignore": [
+    "@tanstack/workspace-plugin",
+    "@tanstack/ai-codemods",
+    "@tanstack/ai-code-mode-models-eval",
+    "@tanstack/ai-e2e",
+    "stream-processor-panel",
+    "ts-*",
+    "vanilla-chat"
+  ],
+  "___experimentalUnsafeOptions_WILL_CHANGE_IN_PATCH": {
+    "onlyUpdatePeerDependentsWhenOutOfRange": true
+  }
+}
